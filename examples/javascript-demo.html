@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript ES6+ State & DOM Demo | Kamana Acharya</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/demos.css">
+</head>
+<body data-demo="javascript">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-badge">CET138</span>
+        <span class="brand-name">← Back to Portfolio</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="demo-header">
+    <div class="container">
+      <span class="section-badge">Section 05 Working Example</span>
+      <h1>JavaScript ES6+ Sprint Task Manager & State Inspector</h1>
+      <p>
+        Demonstrates event-driven DOM updates, functional array filtering/sorting, and client-side data persistence via <code>localStorage</code>.
+      </p>
+    </div>
+  </section>
+
+  <main class="demo-main">
+    <div class="container">
+      <div class="demo-grid-2">
+        <section class="panel">
+          <h2>Interactive Task Board</h2>
+
+          <form id="taskForm" class="mb-1-15">
+            <div class="form-group">
+              <label for="taskTitle">New Developer Task</label>
+              <input type="text" id="taskTitle" class="form-control" required placeholder="e.g., Write unit tests for REST API routes">
+            </div>
+            <div class="demo-grid-2 gap-sm">
+              <div class="form-group">
+                <label for="taskCategory">Category</label>
+                <select id="taskCategory" class="form-control">
+                  <option value="HTML/CSS">HTML/CSS</option>
+                  <option value="JavaScript" selected>JavaScript</option>
+                  <option value="Backend">Backend</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="taskPriority">Priority</label>
+                <select id="taskPriority" class="form-control">
+                  <option value="High">High</option>
+                  <option value="Medium" selected>Medium</option>
+                  <option value="Low">Low</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary">Add Task to State</button>
+          </form>
+
+          <div class="demo-grid-3 mb-1">
+            <input type="search" id="taskSearch" class="form-control" placeholder="Search tasks..." aria-label="Search tasks">
+            <select id="taskFilter" class="form-control" aria-label="Filter tasks">
+              <option value="all">All Tasks</option>
+              <option value="active">Active Only</option>
+              <option value="completed">Completed Only</option>
+            </select>
+            <select id="taskSort" class="form-control" aria-label="Sort tasks">
+              <option value="newest">Sort: Newest</option>
+              <option value="priority">Sort: High Priority</option>
+            </select>
+          </div>
+
+          <div class="panel-header-row mb-0-85">
+            <small id="taskStats" class="stats-label"></small>
+            <button type="button" id="resetTasksBtn" class="btn btn-secondary btn-sm">Reset Sample Data</button>
+          </div>
+
+          <div id="taskList"></div>
+        </section>
+
+        <section class="panel">
+          <h2>Under-the-Hood JS State & Event Trace</h2>
+          <p class="muted-note">
+            Shows the serialized JSON array stored in <code>localStorage</code> and logs each DOM event listener execution in real time.
+          </p>
+
+          <h3 class="sub-panel-title">DOM Event Execution Log</h3>
+          <pre id="jsEventLog" class="terminal-box terminal-sm mb-1-15"></pre>
+
+          <h3 class="sub-panel-title">Live <code>localStorage</code> JSON State</h3>
+          <pre id="jsStatePreview" class="terminal-box terminal-md"></pre>
+        </section>
+      </div>
+
+      <aside class="demo-explain-box">
+        <h3>What This Demonstrates & How It Works</h3>
+        <p>
+          Rather than mutating individual DOM nodes manually, this application uses a single source of truth (<code>tasks</code> array). Creating, toggling, or deleting a task updates the state array, serializes it into <code>localStorage</code> with <code>JSON.stringify()</code>, and re-renders the view through an ES6+ <code>.filter()</code> → <code>.sort()</code> → <code>.map()</code> pipeline. A single delegated click listener on <code>#taskList</code> handles all row buttons, and <code>escapeHtml()</code> sanitizes user text before rendering.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Kamana Acharya</strong> • CET138 Full Stack Development</p>
+      <a href="../index.html" class="btn btn-secondary btn-sm">Back to Portfolio</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/demos.js"></script>
+</body>
+</html>

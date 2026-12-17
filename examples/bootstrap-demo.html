@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap 5 Framework Demo | Kamana Acharya</title>
+  <link href="../vendor/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light" data-demo="bootstrap">
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-dark" href="../index.html">
+        <span class="badge bg-primary me-2">CET138</span>← Back to Portfolio
+      </a>
+      <div class="d-flex align-items-center gap-2">
+        <span id="bpBadge" class="badge text-bg-dark font-monospace">Active Breakpoint: LG</span>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#bootstrapDemoNav" aria-controls="bootstrapDemoNav" aria-expanded="false" aria-label="Toggle demo navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="bootstrapDemoNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-semibold">
+          <li class="nav-item"><a class="nav-link" href="fullstack-demo.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html-demo.html">HTML5</a></li>
+          <li class="nav-item"><a class="nav-link" href="css-demo.html">CSS3</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="bootstrap-demo.html">Bootstrap 5</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript-demo.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="py-4 bg-white border-bottom">
+    <div class="container">
+      <span class="badge bg-primary-subtle text-primary-emphasis mb-2">Section 04 Working Example</span>
+      <h1 class="h2 fw-bold text-dark mb-1">Bootstrap 5 Responsive Grid & UI Component Showcase</h1>
+      <p class="text-secondary mb-0">
+        Resize your browser window or switch column presets below to see Bootstrap 5's 12-column grid, cards, accordion, alerts, form validation, and modal components in action.
+      </p>
+    </div>
+  </header>
+
+  <main class="container py-4">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4 p-3 border rounded bg-white">
+      <div>
+        <h2 class="h5 mb-1">12-Column Responsive Grid Switcher</h2>
+        <small class="text-secondary">Dynamically swaps Bootstrap column classes across the project cards below.</small>
+      </div>
+      <div class="btn-group" id="gridLayoutButtons" role="group" aria-label="Grid Column Presets">
+        <button type="button" class="btn btn-outline-primary active" data-cols="col-12 col-md-6 col-lg-4">3 Columns (col-lg-4)</button>
+        <button type="button" class="btn btn-outline-primary" data-cols="col-12 col-md-6">2 Columns (col-md-6)</button>
+        <button type="button" class="btn btn-outline-primary" data-cols="col-12">Stacked (col-12)</button>
+      </div>
+    </div>
+
+    <div class="row g-4 mb-4">
+      <div class="demo-project-col col-12 col-md-6 col-lg-4">
+        <div class="card h-100 border">
+          <div class="card-body">
+            <span class="badge text-bg-primary mb-2">Responsive Grid</span>
+            <h3 class="h5 card-title">Mobile-First Breakpoints</h3>
+            <p class="card-text text-secondary">
+              Bootstrap scales layouts cleanly from <code>xs</code> (<576px) up to <code>xxl</code> (≥1400px) using Flexbox containers and gutter utilities (<code>g-4</code>).
+            </p>
+          </div>
+          <div class="card-footer bg-white border-top-0">
+            <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#architectureModal">
+              Open Bootstrap Modal
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-project-col col-12 col-md-6 col-lg-4">
+        <div class="card h-100 border">
+          <div class="card-body">
+            <span class="badge text-bg-success mb-2">Utility API</span>
+            <h3 class="h5 card-title">Spacing & Flex Utilities</h3>
+            <p class="card-text text-secondary">
+              Classes like <code>d-flex</code>, <code>justify-content-between</code>, <code>p-3</code>, and <code>border</code> reduce repetitive custom CSS rules.
+            </p>
+          </div>
+          <div class="card-footer bg-white border-top-0">
+            <button type="button" id="triggerAlertBtn" class="btn btn-outline-success btn-sm">
+              Trigger Live Alert
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-project-col col-12 col-md-6 col-lg-4">
+        <div class="card h-100 border">
+          <div class="card-body">
+            <span class="badge text-bg-dark mb-2">Zero jQuery</span>
+            <h3 class="h5 card-title">Declarative JS Plugins</h3>
+            <p class="card-text text-secondary">
+              Modals, accordions, navbars, and alerts initialize automatically via semantic <code>data-bs-*</code> HTML attributes.
+            </p>
+          </div>
+          <div class="card-footer bg-white border-top-0">
+            <span class="text-secondary small font-monospace">bootstrap.bundle.min.js</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="liveAlertPlaceholder"></div>
+
+    <div class="row g-4 mt-1">
+      <div class="col-12 col-lg-7">
+        <h2 class="h5 mb-3">Bootstrap 5 Accordion Component</h2>
+        <div class="accordion" id="bootstrapFaqAccordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                How does Bootstrap's 12-column system calculate widths?
+              </button>
+            </h3>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#bootstrapFaqAccordion">
+              <div class="accordion-body">
+                Each <code>.row</code> divides horizontal space into 12 equal percentage tracks. Combining <code>col-lg-4</code> three times equals 12 columns (33.33% each), whereas on smaller viewports <code>col-12</code> stacks each card to 100% width.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                When should a developer choose Bootstrap vs. custom CSS?
+              </button>
+            </h3>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#bootstrapFaqAccordion">
+              <div class="accordion-body">
+                Bootstrap is ideal for rapid prototyping, dashboards, and teams needing consistent accessible components out of the box, while custom CSS Grid/Flexbox gives finer control for bespoke brand interfaces.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-5">
+        <h2 class="h5 mb-3">Bootstrap Form & Validation States</h2>
+        <form id="bsValidationForm" class="p-3 bg-white border rounded needs-validation" novalidate>
+          <div class="mb-3">
+            <label for="bsRoleInput" class="form-label fw-semibold">Target Developer Track</label>
+            <input type="text" class="form-control" id="bsRoleInput" placeholder="e.g., Full Stack Graduate" required>
+            <div class="invalid-feedback">Please enter a target role to test <code>.invalid-feedback</code>.</div>
+          </div>
+          <div class="d-flex justify-content-between align-items-center gap-2 flex-wrap">
+            <button class="btn btn-primary btn-sm" type="submit">Validate Form</button>
+            <small id="bsFormStatus" class="text-secondary"></small>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-white border-top py-3 mt-4">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <small class="text-secondary"><strong>Kamana Acharya</strong> • CET138 Full Stack Development</small>
+      <a href="../index.html" class="btn btn-outline-secondary btn-sm">Back to Portfolio</a>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="architectureModal" tabindex="-1" aria-labelledby="architectureModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="architectureModalLabel">Bootstrap 5 Modal Component</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          This modal dialog manages keyboard focus trapping, Escape-key closing, backdrop click dismissal, and <code>aria-hidden</code> attributes natively through Bootstrap 5's JavaScript bundle.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../vendor/bootstrap.bundle.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/demos.js"></script>
+</body>
+</html>

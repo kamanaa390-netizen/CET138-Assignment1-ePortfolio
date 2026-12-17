@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS3 Box Model & Layout Studio | Kamana Acharya</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/demos.css">
+</head>
+<body data-demo="css">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-badge">CET138</span>
+        <span class="brand-text">← Back to Portfolio</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="demo-banner">
+    <div class="container">
+      <span class="section-tag">Section 03 Working Example</span>
+      <h1>CSS3 Box Model, Flexbox & Grid Layout Studio</h1>
+      <p>
+        Explore how <code>box-sizing</code> affects calculated element dimensions and compare 1D Flexbox alignment against 2D CSS Grid layouts.
+      </p>
+    </div>
+  </section>
+
+  <main class="demo-workspace">
+    <div class="container">
+      <div class="demo-grid-2">
+        <!-- Interactive Box Model -->
+        <section class="panel">
+          <h2>1. Interactive CSS Box Model</h2>
+
+          <div class="form-group">
+            <label for="boxSizingSelect"><code>box-sizing</code> Mode</label>
+            <select id="boxSizingSelect" class="form-control">
+              <option value="border-box">border-box (Recommended)</option>
+              <option value="content-box">content-box (Default Legacy)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="padSlider">Padding (Inner Space): <strong id="padVal">16px</strong></label>
+            <input type="range" id="padSlider" class="slider-full" min="0" max="24" value="16">
+          </div>
+
+          <div class="form-group">
+            <label for="borderSlider">Border Width (Dark Frame): <strong id="borderVal">4px</strong></label>
+            <input type="range" id="borderSlider" class="slider-full" min="0" max="16" value="4">
+          </div>
+
+          <div class="form-group">
+            <label for="marginSlider">Margin (Outer Amber Space): <strong id="marginVal">16px</strong></label>
+            <input type="range" id="marginSlider" class="slider-full" min="0" max="36" value="16">
+          </div>
+
+          <div class="box-visual-area">
+            <div id="boxMarginWrapper" class="box-margin-layer">
+              <div id="boxDemoTarget" class="box-content-layer">
+                Content Box<br>(180px declared)
+              </div>
+            </div>
+          </div>
+
+          <p id="computedMetrics" class="metrics-readout"></p>
+        </section>
+
+        <!-- Flexbox vs CSS Grid Playground -->
+        <section class="panel">
+          <h2>2. Flexbox & CSS Grid Playground</h2>
+
+          <div class="form-group">
+            <label for="layoutModeSelect">Layout System</label>
+            <select id="layoutModeSelect" class="form-control">
+              <option value="flex">CSS Flexbox (1D Alignment)</option>
+              <option value="grid">CSS Grid (2D Columns & Rows)</option>
+            </select>
+          </div>
+
+          <div id="flexControls">
+            <div class="form-group">
+              <label for="justifySelect"><code>justify-content</code></label>
+              <select id="justifySelect" class="form-control">
+                <option value="flex-start">flex-start</option>
+                <option value="center">center</option>
+                <option value="space-between" selected>space-between</option>
+                <option value="space-evenly">space-evenly</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="alignSelect"><code>align-items</code></label>
+              <select id="alignSelect" class="form-control">
+                <option value="stretch">stretch</option>
+                <option value="center" selected>center</option>
+                <option value="flex-start">flex-start</option>
+                <option value="flex-end">flex-end</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="gridControls" class="is-hidden">
+            <div class="form-group">
+              <label for="gridColsSelect"><code>grid-template-columns</code></label>
+              <select id="gridColsSelect" class="form-control">
+                <option value="repeat(2, 1fr)">repeat(2, 1fr)</option>
+                <option value="repeat(3, 1fr)" selected>repeat(3, 1fr)</option>
+                <option value="2fr 1fr 1fr">2fr 1fr 1fr (Asymmetric)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="gapSlider"><code>gap</code>: <strong id="gapVal">12px</strong></label>
+            <input type="range" id="gapSlider" class="slider-full" min="4" max="32" value="12">
+          </div>
+
+          <div id="layoutStage" class="layout-stage">
+            <div class="stage-item">Card 01</div>
+            <div class="stage-item">Card 02</div>
+            <div class="stage-item">Card 03</div>
+            <div class="stage-item">Card 04</div>
+          </div>
+
+          <div class="code-box">
+            <div class="code-box-bar">
+              <span>Generated CSS Rules</span>
+              <button type="button" class="copy-btn" data-target="generatedCssCode">Copy CSS</button>
+            </div>
+            <pre><code id="generatedCssCode"></code></pre>
+          </div>
+        </section>
+      </div>
+
+      <aside class="demo-explain-box">
+        <h3>What This Demonstrates & How It Works</h3>
+        <p>
+          In the Box Model studio, switching between <code>border-box</code> and <code>content-box</code> shows why modern stylesheets apply <code>box-sizing: border-box</code> globally: under <code>content-box</code>, padding and borders expand the element's rendered width beyond <code>180px</code>, whereas <code>border-box</code> absorbs them cleanly inside the declared width. In the Layout Playground, changing controls updates inline CSS Flexbox or Grid properties on the live container and outputs copy-ready CSS rules.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Kamana Acharya</strong> • CET138 Full Stack Development</p>
+      <a href="../index.html" class="btn btn-secondary btn-sm">Back to Portfolio</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/demos.js"></script>
+</body>
+</html>

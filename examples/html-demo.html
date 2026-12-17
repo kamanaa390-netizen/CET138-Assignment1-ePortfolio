@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML5 Semantic & Validation Demo | Kamana Acharya</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/demos.css">
+</head>
+<body data-demo="html">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-badge">CET138</span>
+        <span class="brand-text">← Back to Portfolio</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="demo-banner">
+    <div class="container">
+      <span class="section-tag">Section 02 Working Example</span>
+      <h1>HTML5 Semantic Landmarks & Native Form Validation Lab</h1>
+      <p>
+        Demonstrates accessible document hierarchy using semantic HTML5 elements alongside browser-native Constraint Validation API states.
+      </p>
+    </div>
+  </section>
+
+  <main class="demo-workspace">
+    <div class="container">
+      <div class="demo-grid-2">
+        <!-- Semantic Landmarks Visualizer -->
+        <section class="panel">
+          <div class="panel-header-row">
+            <h2>1. Semantic Document Structure</h2>
+            <button type="button" id="toggleOutlinesBtn" class="btn btn-primary btn-sm">Hide Semantic Outlines</button>
+          </div>
+          <p class="muted-note">
+            Toggle the inspector to see how screen readers and search engines parse semantic HTML5 landmarks instead of generic <code>&lt;div&gt;</code> containers. Because an HTML document permits only one visible <code>&lt;main&gt;</code> landmark, the primary region below is simulated cleanly.
+          </p>
+
+          <div id="semanticPlayground" class="semantic-sample show-landmarks">
+            <header>
+              <span class="landmark-tag">&lt;header&gt; Introductory banner</span>
+              <strong>Graduate Job Board</strong>
+            </header>
+            <nav aria-label="Sample sub-navigation">
+              <span class="landmark-tag">&lt;nav&gt; Primary navigation links</span>
+              <span>Roles • Companies • Saved</span>
+            </nav>
+            <div class="mock-main">
+              <span class="landmark-tag">&lt;main&gt; Unique primary page content</span>
+              <article>
+                <span class="landmark-tag">&lt;article&gt; Self-contained job listing</span>
+                <strong>Junior Full Stack Engineer</strong>
+                <p class="mock-article-copy">Requires HTML5, CSS3, JavaScript, and REST API fundamentals.</p>
+              </article>
+              <aside>
+                <span class="landmark-tag">&lt;aside&gt; Tangentially related tip</span>
+                <small>Tip: Include a GitHub portfolio link on your CV.</small>
+              </aside>
+            </div>
+            <footer>
+              <span class="landmark-tag">&lt;footer&gt; Metadata & copyright</span>
+              <small>© 2026 Graduate Careers Portal</small>
+            </footer>
+          </div>
+        </section>
+
+        <!-- Native HTML5 Constraint Validation -->
+        <section class="panel">
+          <h2>2. Native HTML5 Form Validation</h2>
+          <p class="muted-note">
+            Type into the fields below to watch the browser's built-in <code>ValidityState</code> object update in real time without external validation libraries.
+          </p>
+
+          <form id="htmlValidationForm" novalidate>
+            <div class="form-group">
+              <label for="gradName">Full Name (<code>required minlength="3"</code>)</label>
+              <input type="text" id="gradName" name="fullName" class="form-control" required minlength="3" placeholder="Kamana Acharya">
+            </div>
+            <div class="form-group">
+              <label for="gradEmail">Email Address (<code>type="email" required</code>)</label>
+              <input type="email" id="gradEmail" name="email" class="form-control" required placeholder="kamana@university.ac.uk">
+            </div>
+            <div class="form-group">
+              <label for="gradPortfolio">Portfolio URL (<code>type="url"</code>)</label>
+              <input type="url" id="gradPortfolio" name="portfolioUrl" class="form-control" placeholder="https://github.com/kamanaacharya">
+            </div>
+            <div class="form-group">
+              <label for="gradPhone">UK Mobile (<code>pattern="^07[0-9]{9}$"</code>)</label>
+              <input type="tel" id="gradPhone" name="ukMobile" class="form-control" pattern="^07[0-9]{9}$" placeholder="07700900123">
+            </div>
+            <button type="submit" class="btn btn-primary">Test Native Browser Validation</button>
+          </form>
+
+          <div id="htmlFormFeedback" class="feedback-banner is-hidden" role="status" aria-live="polite"></div>
+
+          <h3 class="sub-panel-title mt-1-25">Live DOM <code>ValidityState</code> Output</h3>
+          <pre id="validityReport" class="terminal-box"></pre>
+        </section>
+      </div>
+
+      <aside class="demo-explain-box">
+        <h3>What This Demonstrates & How It Works</h3>
+        <p>
+          Panel 1 highlights how semantic elements (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code>) expose meaningful document regions to assistive technologies. Panel 2 listens to the <code>input</code> event on HTML5 form controls and serializes each input's native <code>element.validity</code> flags (<code>valueMissing</code>, <code>tooShort</code>, <code>typeMismatch</code>, <code>patternMismatch</code>) directly from the browser's Constraint Validation API.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Kamana Acharya</strong> • CET138 Full Stack Development</p>
+      <a href="../index.html" class="btn btn-secondary btn-sm">Back to Portfolio</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/demos.js"></script>
+</body>
+</html>

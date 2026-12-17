@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Stack Architecture Demo | Kamana Acharya</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/demos.css">
+</head>
+<body data-demo="fullstack">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <span class="brand-badge">CET138</span>
+        <span class="brand-name">← Back to Portfolio</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="demo-header">
+    <div class="container">
+      <span class="section-badge">Section 01 Working Example</span>
+      <h1>Full Stack 3-Tier Request & CRUD Simulator</h1>
+      <p>
+        Demonstrates how a client frontend sends JSON over HTTP to a REST API layer, passes server validation, and updates persistent database records.
+      </p>
+    </div>
+  </section>
+
+  <main class="demo-main">
+    <div class="container">
+      <div class="pipeline-steps" aria-label="Three-Tier Architecture Flow">
+        <div class="pipe-node active" id="pipeClient">
+          <strong>1. Client Frontend (Browser)</strong>
+          <span>HTML Form + ES6 Fetch JSON</span>
+        </div>
+        <div class="pipe-node" id="pipeApi">
+          <strong>2. REST API Middleware (Server)</strong>
+          <span>Routing, Validation & HTTP Status</span>
+        </div>
+        <div class="pipe-node" id="pipeDb">
+          <strong>3. Database Layer (Storage)</strong>
+          <span>CRUD Persistence & Query Result</span>
+        </div>
+      </div>
+
+      <div class="demo-grid-2">
+        <section class="panel">
+          <h2>Client Request Builder (POST / GET)</h2>
+          <form id="fsForm">
+            <div class="form-group">
+              <label for="fsCompany">Company Name</label>
+              <input type="text" id="fsCompany" class="form-control" placeholder="e.g., Sage UK">
+            </div>
+            <div class="form-group">
+              <label for="fsRole">Graduate Role</label>
+              <input type="text" id="fsRole" class="form-control" placeholder="e.g., Junior Full Stack Developer">
+            </div>
+            <div class="form-group">
+              <label for="fsStatus">Initial Application Stage</label>
+              <select id="fsStatus" class="form-control">
+                <option value="Applied">Applied</option>
+                <option value="Interview">Interview</option>
+                <option value="Technical Test">Technical Test</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="fsSimulateError">
+                Simulate Server Validation Error (<code>400 Bad Request</code>)
+              </label>
+            </div>
+            <div class="hero-actions">
+              <button type="submit" class="btn btn-primary">Send POST Request</button>
+              <button type="button" id="fsFetchBtn" class="btn btn-secondary">Send GET All Request</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel">
+          <h2>HTTP Request & JSON Response Inspector</h2>
+          <pre id="fsHttpOutput" class="terminal-box"></pre>
+        </section>
+      </div>
+
+      <section class="panel mt-1-5">
+        <div class="panel-header-row">
+          <h2>Database Records Table (Persistent State)</h2>
+          <button type="button" id="fsResetBtn" class="btn btn-secondary btn-sm">Reset Seed Records</button>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Company</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>REST Actions (PATCH / DELETE)</th>
+              </tr>
+            </thead>
+            <tbody id="fsDbTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <aside class="demo-explain-box">
+        <h3>What This Demonstrates & How It Works</h3>
+        <p>
+          Each action models a real RESTful lifecycle: <code>POST</code> validates the JSON payload before returning <code>201 Created</code> (or halting at the API tier with <code>400 Bad Request</code> without touching the database), <code>GET</code> retrieves records with <code>200 OK</code>, <code>PATCH</code> updates a single resource state, and <code>DELETE</code> removes it with <code>204 No Content</code>. Records are persisted in <code>localStorage</code> so state survives page reloads. The server and database are simulated in JavaScript: no real back end is used, because this module is limited to HTML, CSS, JavaScript and Bootstrap.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Kamana Acharya</strong> • CET138 Full Stack Development</p>
+      <a href="../index.html" class="btn btn-secondary btn-sm">Back to Portfolio</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/demos.js"></script>
+</body>
+</html>

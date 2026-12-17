@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CET138 Full Stack Development Assignment 1 ePortfolio by Kamana Acharya">
+  <title>Kamana Acharya | CET138 Full Stack ePortfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">CET138</span>
+        <span class="brand-name">Kamana Acharya</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+        ☰
+      </button>
+
+      <nav id="navMenu" class="site-nav" aria-label="Primary Navigation">
+        <a href="#fullstack" class="nav-link">1. Full Stack</a>
+        <a href="#html" class="nav-link">2. HTML</a>
+        <a href="#css" class="nav-link">3. CSS</a>
+        <a href="#bootstrap" class="nav-link">4. Bootstrap</a>
+        <a href="#javascript" class="nav-link">5. JavaScript</a>
+        <a href="#references" class="nav-link">References</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero / Candidate Profile -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">CET138 Full Stack Development • Assignment 1</span>
+          <h1>Junior Full Stack Developer ePortfolio</h1>
+          <p class="hero-lead">
+            A structured portfolio demonstrating my understanding of end-to-end web application development across
+            three-tier architecture, semantic HTML5, responsive CSS3, Bootstrap 5, and interactive ES6+ JavaScript.
+          </p>
+          <div class="hero-actions">
+            <a href="#fullstack" class="btn btn-hero-primary">Explore Portfolio Sections</a>
+            <a href="examples/fullstack-demo.html" class="btn btn-hero-outline">Launch Live Demos</a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Student Details">
+          <div class="profile-header">
+            <div class="profile-initials" aria-hidden="true">KA</div>
+            <div>
+              <h2>Kamana Acharya</h2>
+              <p class="profile-subtitle">Junior Full Stack Developer Candidate</p>
+            </div>
+          </div>
+
+          <dl class="profile-meta">
+            <div class="meta-row">
+              <dt>Module</dt>
+              <dd>CET138 Full Stack Development</dd>
+            </div>
+            <div class="meta-row">
+              <dt>Submission</dt>
+              <dd>Assignment 1 — ePortfolio</dd>
+            </div>
+          </dl>
+
+          <div class="skill-tags" aria-label="Core Technologies">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>Bootstrap 5</span>
+            <span>JavaScript ES6+</span>
+            <span>HTTP concepts</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Quick Topic Index -->
+    <section class="index-bar" aria-label="Portfolio Contents">
+      <div class="container index-grid">
+        <a href="#fullstack" class="index-card">
+          <span class="index-num">01</span>
+          <div>
+            <strong>Full Stack</strong>
+            <p>3-Tier Architecture</p>
+          </div>
+        </a>
+        <a href="#html" class="index-card">
+          <span class="index-num">02</span>
+          <div>
+            <strong>HTML5</strong>
+            <p>Semantics & Forms</p>
+          </div>
+        </a>
+        <a href="#css" class="index-card">
+          <span class="index-num">03</span>
+          <div>
+            <strong>CSS3</strong>
+            <p>Box Model & Grid</p>
+          </div>
+        </a>
+        <a href="#bootstrap" class="index-card">
+          <span class="index-num">04</span>
+          <div>
+            <strong>Bootstrap 5</strong>
+            <p>12-Column System</p>
+          </div>
+        </a>
+        <a href="#javascript" class="index-card">
+          <span class="index-num">05</span>
+          <div>
+            <strong>JavaScript</strong>
+            <p>DOM & Client State</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 1: WHAT IS FULL STACK DEVELOPMENT?
+         ========================================================= -->
+    <section id="fullstack" class="topic-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-badge">Section 01</span>
+          <h2>What is Full Stack Development?</h2>
+          <p class="section-desc">
+            Designing, building, and connecting the user-facing frontend, server-side application logic, and database persistence layer.
+          </p>
+        </div>
+
+        <div class="topic-grid">
+          <article class="card">
+            <h3>The Three-Tier Web Architecture</h3>
+            <p>
+              <strong>Full stack development</strong> refers to working across every layer required to deliver a dynamic web
+              application. Rather than treating the browser and server in isolation, a full stack developer understands how
+              client interactions generate HTTP requests, how server routes validate and process data, and how records are
+              persisted reliably (Mozilla Developer Network, n.d.a).
+            </p>
+
+            <div class="tier-stack">
+              <div class="tier-item">
+                <h4>1. Frontend (Client Tier)</h4>
+                <p>Built with HTML, CSS, and JavaScript. Runs in the user's browser to render accessible interfaces, perform initial input checks, and exchange JSON with APIs via <code>fetch()</code>.</p>
+              </div>
+              <div class="tier-item">
+                <h4>2. Backend (Application & API Tier)</h4>
+                <p>Runs on a server (such as Node.js/Express, Python, PHP, or C#). Handles routing, authentication, business logic, server-side validation, security (HTTPS, parameterized queries), and HTTP status codes.</p>
+              </div>
+              <div class="tier-item">
+                <h4>3. Database (Persistence Tier)</h4>
+                <p>Stores structured records in relational databases (PostgreSQL, MySQL) or document stores (MongoDB) so application state persists across sessions and devices.</p>
+              </div>
+            </div>
+
+            <h4 class="sub-heading">Static vs. Dynamic Web Applications</h4>
+            <div class="table-scroll">
+              <table class="info-table">
+                <thead>
+                  <tr>
+                    <th>Aspect</th>
+                    <th>Static Web Application</th>
+                    <th>Dynamic Web Application</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Content Delivery</strong></td>
+                    <td>Serves pre-built HTML, CSS, and JS files directly from a web server or CDN.</td>
+                    <td>Generates or updates content on demand from APIs, user input, and database queries.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Data & State</strong></td>
+                    <td>Fixed content; identical for every visitor until source files are redeployed.</td>
+                    <td>Personalized, stateful CRUD operations persisted in a database or storage layer.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Typical Use Case</strong></td>
+                    <td>Documentation, landing pages, and informational brochure sites.</td>
+                    <td>Job portals, e-commerce platforms, dashboards, and SaaS applications.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <aside class="card demo-panel">
+            <span class="demo-label">Interactive Working Example</span>
+            <h3>3-Tier Request & CRUD Lifecycle Simulator</h3>
+            <p>
+              <strong>What this demonstrates:</strong> Models how a browser client communicates with a REST API and persistent database using <code>POST</code>, <code>GET</code>, <code>PATCH</code>, and <code>DELETE</code> operations.
+            </p>
+            <p>
+              <strong>How it works:</strong> Submitting the form serializes inputs into JSON, runs simulated server validation (including a toggleable <code>400 Bad Request</code> error), and persists updates in <code>localStorage</code>. <strong>Scope:</strong> the server and database are simulated in JavaScript, because this module uses only HTML, CSS, JavaScript and Bootstrap.
+            </p>
+
+            <div class="code-box">
+              <div class="code-box-bar">
+                <span>REST API Fetch Pattern (ES6+)</span>
+                <button type="button" class="copy-btn" data-target="snippet-fullstack">Copy</button>
+              </div>
+              <pre><code id="snippet-fullstack">async function createApplication(payload) {
+  const response = await fetch('/api/v1/applications', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload)
+  });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  return await response.json();
+}</code></pre>
+            </div>
+
+            <a href="examples/fullstack-demo.html" class="btn btn-primary btn-full">
+              Open Full Stack Architecture Demo →
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: HTML
+         ========================================================= -->
+    <section id="html" class="topic-section section-subtle">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-badge">Section 02</span>
+          <h2>HTML5 (HyperText Markup Language)</h2>
+          <p class="section-desc">
+            Structuring meaningful, accessible, and SEO-friendly web documents using semantic landmarks and native form validation.
+          </p>
+        </div>
+
+        <div class="topic-grid">
+          <article class="card">
+            <h3>Semantic Markup & Document Accessibility</h3>
+            <p>
+              <strong>HTML5</strong> forms the structural foundation of every web page, defining the Document Object Model (DOM)
+              tree styled by CSS and controlled by JavaScript. Modern HTML prioritizes <strong>semantic tags</strong> whose names
+              convey document meaning rather than visual styling alone (WHATWG, n.d.).
+            </p>
+            <ul class="clean-list">
+              <li>
+                <strong>Document Metadata & Hierarchy:</strong> Declaring <code>&lt;!DOCTYPE html&gt;</code>, <code>lang="en"</code>, UTF-8 encoding, a responsive <code>viewport</code> meta tag, and a logical <code>&lt;h1&gt;</code>–<code>&lt;h6&gt;</code> heading outline ensures reliable rendering across devices.
+              </li>
+              <li>
+                <strong>Semantic Landmarks:</strong> Elements such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, and <code>&lt;footer&gt;</code> help screen readers and search engines navigate page structure.
+              </li>
+              <li>
+                <strong>Accessible Form Controls:</strong> Pairing explicit <code>&lt;label for="..."&gt;</code> elements with inputs, providing descriptive <code>alt</code> text on images, and using semantic types (<code>email</code>, <code>url</code>, <code>tel</code>) improve usability.
+              </li>
+              <li>
+                <strong>Constraint Validation API:</strong> Attributes like <code>required</code>, <code>minlength</code>, and <code>pattern</code> enforce input rules natively before custom scripts run.
+              </li>
+            </ul>
+          </article>
+
+          <aside class="card demo-panel">
+            <span class="demo-label">Interactive Working Example</span>
+            <h3>Semantic Landmarks & Form Validation Lab</h3>
+            <p>
+              <strong>What this demonstrates:</strong> Contrasts semantic HTML5 document landmarks against generic containers and exposes browser-native form validation states.
+            </p>
+            <p>
+              <strong>How it works:</strong> Toggle the landmark inspector to outline each semantic region, and type into the form to observe live DOM <code>ValidityState</code> flags update in real time.
+            </p>
+
+            <div class="code-box">
+              <div class="code-box-bar">
+                <span>Semantic Document & Form Markup</span>
+                <button type="button" class="copy-btn" data-target="snippet-html">Copy</button>
+              </div>
+              <pre><code id="snippet-html">&lt;main&gt;
+  &lt;article aria-labelledby="role-heading"&gt;
+    &lt;h2 id="role-heading"&gt;Graduate Role Application&lt;/h2&gt;
+    &lt;label for="applicant-email"&gt;University Email&lt;/label&gt;
+    &lt;input id="applicant-email" name="email" type="email" required&gt;
+  &lt;/article&gt;
+&lt;/main&gt;</code></pre>
+            </div>
+
+            <a href="examples/html-demo.html" class="btn btn-primary btn-full">
+              Open HTML5 Semantic & Form Lab →
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: CSS
+         ========================================================= -->
+    <section id="css" class="topic-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-badge">Section 03</span>
+          <h2>CSS3 (Cascading Style Sheets)</h2>
+          <p class="section-desc">
+            Controlling visual hierarchy, the box model, responsive Flexbox and Grid layouts, and design tokens via custom properties.
+          </p>
+        </div>
+
+        <div class="topic-grid">
+          <article class="card">
+            <h3>Box Model, Flexbox, CSS Grid & Responsive Design</h3>
+            <p>
+              <strong>CSS3</strong> separates visual presentation from HTML structure, allowing a single stylesheet to maintain
+              consistent typography, spacing, and color hierarchy across an entire site. Understanding the <strong>Cascade,
+              Specificity, and Inheritance</strong> prevents conflicting style overrides (Mozilla Developer Network, n.d.b).
+            </p>
+            <ul class="clean-list">
+              <li>
+                <strong>The CSS Box Model:</strong> Every element wraps <code>content</code> inside <code>padding</code>, <code>border</code>, and <code>margin</code>. Setting <code>box-sizing: border-box</code> includes padding and borders inside declared widths.
+              </li>
+              <li>
+                <strong>Flexbox vs. CSS Grid:</strong> <strong>Flexbox</strong> aligns elements along a single axis (navigation bars, button rows), while <strong>CSS Grid</strong> manages two-dimensional rows and columns simultaneously.
+              </li>
+              <li>
+                <strong>Custom Properties & Breakpoints:</strong> CSS variables (<code>--accent-primary</code>) keep colors consistent, and <code>@media</code> queries stack multi-column grids cleanly below <code>768px</code>.
+              </li>
+            </ul>
+          </article>
+
+          <aside class="card demo-panel">
+            <span class="demo-label">Interactive Working Example</span>
+            <h3>Live Box Model, Flexbox & Grid Studio</h3>
+            <p>
+              <strong>What this demonstrates:</strong> Visualizes how <code>content-box</code> and <code>border-box</code> calculate element dimensions and compares Flexbox with CSS Grid layouts.
+            </p>
+            <p>
+              <strong>How it works:</strong> Adjust spacing sliders and alignment controls to update the live preview stage, inspect rendered pixel widths, and copy the generated CSS rules.
+            </p>
+
+            <div class="code-box">
+              <div class="code-box-bar">
+                <span>Responsive Auto-Fit CSS Grid</span>
+                <button type="button" class="copy-btn" data-target="snippet-css">Copy</button>
+              </div>
+              <pre><code id="snippet-css">.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  box-sizing: border-box;
+}</code></pre>
+            </div>
+
+            <a href="examples/css-demo.html" class="btn btn-primary btn-full">
+              Open CSS3 Layout & Box Model Studio →
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: BOOTSTRAP FRAMEWORK
+         ========================================================= -->
+    <section id="bootstrap" class="topic-section section-subtle">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-badge">Section 04</span>
+          <h2>Bootstrap 5 Framework</h2>
+          <p class="section-desc">
+            Rapid mobile-first UI development using Bootstrap's 12-column responsive grid, utility classes, and accessible JS plugins.
+          </p>
+        </div>
+
+        <div class="topic-grid">
+          <article class="card">
+            <h3>12-Column Responsive Grid & Component System</h3>
+            <p>
+              <strong>Bootstrap 5</strong> is a front-end CSS and JavaScript framework designed for building consistent, mobile-first
+              interfaces quickly. By removing its legacy jQuery dependency, Bootstrap 5 relies purely on vanilla JavaScript
+              and CSS custom properties (Bootstrap, n.d.).
+            </p>
+            <ul class="clean-list">
+              <li>
+                <strong>Mobile-First 12-Column Grid:</strong> Uses <code>.container</code>, <code>.row</code>, and responsive column classes (<code>.col-sm-*</code>, <code>.col-md-*</code>, <code>.col-lg-*</code>) across six standardized breakpoints.
+              </li>
+              <li>
+                <strong>Utility API:</strong> Single-purpose classes for spacing (<code>p-4</code>, <code>mb-3</code>), Flexbox alignment (<code>d-flex</code>, <code>justify-content-between</code>), and borders minimize repetitive CSS.
+              </li>
+              <li>
+                <strong>Accessible Interactive Components:</strong> Pre-built Navbars, Cards, Accordions, Alerts, and Modals initialize declaratively using <code>data-bs-*</code> HTML attributes.
+              </li>
+            </ul>
+
+            <h4 class="sub-heading">Bootstrap 5 Standard Breakpoints</h4>
+            <div class="table-scroll">
+              <table class="info-table">
+                <thead>
+                  <tr>
+                    <th>Tier</th>
+                    <th>Class Infix</th>
+                    <th>Viewport Width</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Extra Small</td>
+                    <td><code>.col-*</code></td>
+                    <td>< 576px</td>
+                  </tr>
+                  <tr>
+                    <td>Small / Medium</td>
+                    <td><code>.col-sm-*</code> / <code>.col-md-*</code></td>
+                    <td>≥ 576px / ≥ 768px</td>
+                  </tr>
+                  <tr>
+                    <td>Large / Extra Large</td>
+                    <td><code>.col-lg-*</code> / <code>.col-xl-*</code></td>
+                    <td>≥ 992px / ≥ 1200px</td>
+                  </tr>
+                  <tr>
+                    <td>Extra Extra Large</td>
+                    <td><code>.col-xxl-*</code></td>
+                    <td>≥ 1400px</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <aside class="card demo-panel">
+            <span class="demo-label">Interactive Working Example</span>
+            <h3>Bootstrap 5 Responsive Grid & Component Showcase</h3>
+            <p>
+              <strong>What this demonstrates:</strong> Live responsive breakpoint detection, dynamic column layout switching, Cards, an Accordion, dismissible Alerts, form validation, and a Modal dialog.
+            </p>
+            <p>
+              <strong>How it works:</strong> Uses the official Bootstrap 5.3 CSS/JS bundle with a live viewport listener that displays the active responsive tier (<code>xs</code> to <code>xxl</code>) as you resize.
+            </p>
+
+            <div class="code-box">
+              <div class="code-box-bar">
+                <span>Bootstrap 5 Responsive Card Grid</span>
+                <button type="button" class="copy-btn" data-target="snippet-bootstrap">Copy</button>
+              </div>
+              <pre><code id="snippet-bootstrap">&lt;div class="container"&gt;
+  &lt;div class="row g-4"&gt;
+    &lt;div class="col-12 col-md-6 col-lg-4"&gt;
+      &lt;div class="card h-100 border"&gt;
+        &lt;div class="card-body"&gt;Responsive Grid Card&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+            </div>
+
+            <a href="examples/bootstrap-demo.html" class="btn btn-primary btn-full">
+              Open Bootstrap 5 Framework Demo →
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: JAVASCRIPT
+         ========================================================= -->
+    <section id="javascript" class="topic-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-badge">Section 05</span>
+          <h2>JavaScript (ES6+ Client-Side Interactivity)</h2>
+          <p class="section-desc">
+            Transforming static documents into dynamic web applications via DOM manipulation, event delegation, array pipelines, and Web Storage.
+          </p>
+        </div>
+
+        <div class="topic-grid">
+          <article class="card">
+            <h3>DOM Manipulation, Events & Client-Side State</h3>
+            <p>
+              <strong>JavaScript</strong> adds dynamic behavior and interactivity directly inside the browser. Modern ES6+ JavaScript
+              responds to user events without full page reloads, transforms data arrays declaratively, and persists state in browser storage (Mozilla Developer Network, n.d.c).
+            </p>
+            <ul class="clean-list">
+              <li>
+                <strong>DOM Querying & Rendering:</strong> Methods such as <code>document.querySelector()</code> and <code>classList.toggle()</code> update page content dynamically in response to state changes.
+              </li>
+              <li>
+                <strong>Event-Driven Architecture:</strong> Using <code>addEventListener()</code> and event delegation on parent containers handles clicks and form submissions cleanly across dynamic lists.
+              </li>
+              <li>
+                <strong>ES6+ Array Methods & LocalStorage:</strong> Methods like <code>.filter()</code>, <code>.map()</code>, and <code>.sort()</code> process application state, while <code>localStorage</code> with <code>JSON.stringify()</code> preserves data across page refreshes.
+              </li>
+            </ul>
+          </article>
+
+          <aside class="card demo-panel">
+            <span class="demo-label">Interactive Working Example</span>
+            <h3>Developer Sprint Task Manager & State Inspector</h3>
+            <p>
+              <strong>What this demonstrates:</strong> A stateful CRUD task manager built with vanilla ES6+ JavaScript featuring live search, status filtering, priority sorting, and <code>localStorage</code> persistence.
+            </p>
+            <p>
+              <strong>How it works:</strong> Each mutation updates a central state array, saves serialized JSON to <code>localStorage</code>, re-renders the filtered DOM list, and logs the event trace live.
+            </p>
+
+            <div class="code-box">
+              <div class="code-box-bar">
+                <span>ES6+ State Filtering & LocalStorage Sync</span>
+                <button type="button" class="copy-btn" data-target="snippet-js">Copy</button>
+              </div>
+              <pre><code id="snippet-js">function syncTasks(tasks) {
+  localStorage.setItem('cet138_tasks', JSON.stringify(tasks));
+  const remaining = tasks.filter(task => !task.completed).length;
+  document.querySelector('#taskStats').textContent = `${remaining} remaining`;
+}</code></pre>
+            </div>
+
+            <a href="examples/javascript-demo.html" class="btn btn-primary btn-full">
+              Open JavaScript Interactive App Demo →
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <section id="references" class="topic-section section-subtle">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-badge">References</span>
+          <h2>References</h2>
+        </div>
+        <ol class="ref-list">
+          <li>Bootstrap (n.d.) <em>Grid system, v5.3</em>. Available at: https://getbootstrap.com/docs/5.3/layout/grid/ (Accessed: 17 December 2026).</li>
+          <li>Mozilla Developer Network (n.d.a) <em>Client-Server overview</em>. Available at: https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Client-Server_overview (Accessed: 17 December 2026).</li>
+          <li>Mozilla Developer Network (n.d.b) <em>CSS cascade</em>. Available at: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascade (Accessed: 17 December 2026).</li>
+          <li>Mozilla Developer Network (n.d.c) <em>Web Storage API</em>. Available at: https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API (Accessed: 17 December 2026).</li>
+          <li>WHATWG (n.d.) <em>HTML Living Standard</em>. Available at: https://html.spec.whatwg.org/multipage/ (Accessed: 17 December 2026).</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Kamana Acharya</strong> • CET138 Full Stack Development Assignment 1</p>
+      <button type="button" id="backToTop" class="btn btn-secondary btn-sm">Back to Top ↑</button>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
